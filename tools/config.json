@@ -1,0 +1,33 @@
+{
+ "n": 4688,
+ "name": "Repair & Maintenance Guide",
+ "function": "Interactive repair & maintenance guide with educational guidance, myths and truths and FAQs",
+ "palette": "#6930c3",
+ "layout": "orbit",
+ "port": 46880,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  19.5,
+  2.44,
+  14.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (repair jobs)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M78 24 a18 18 0 1 0 12 26 L46 94 a9 9 0 0 1 -13 -13 L77 37 a18 18 0 0 0 1 -13 Z\" fill=\"none\" stroke=\"#6930c3\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
